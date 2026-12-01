@@ -24,13 +24,13 @@ hr{border:none;border-top:1px solid var(--line);margin:40px 0}
 </head>
 <body><main>
 <header><img src="icon.svg" alt=""><h1>PrismSpot 搜的快 隐私政策</h1></header>
-<p class="date">更新日期：2026 年 11 月 20 日（适用于 1.0.52 及以后的版本）</p>
+<p class="date">更新日期：2026 年 12 月 1 日（适用于 1.0.55 及以后的版本）</p>
 
 <div class="card">PrismSpot 搜的快是一款在你自己电脑上运行的搜索工具。<strong>你的文件和索引只保存在你的电脑上，我们不收集、不上传、不出售你的任何文件或个人数据，没有统计和广告，不需要注册账号。</strong>只有在你使用全网搜索或 AI 助手时，搜索词或提问内容才会发给相应的公开来源或你自己选择的 AI 服务，下面逐项说明，每一项都可以关闭。</div>
 
 <h2>读取哪些数据</h2>
 <ul>
-<li>为了让你能搜到文件，PrismSpot 会读取你在设置里选择的搜索位置中的文件名、文件夹、修改时间、大小，以及常见文件（PDF、Word、Excel、PPT、文本等）的正文。</li>
+<li>为了让你能搜到文件，PrismSpot 会读取本机磁盘上文件的文件名、文件夹、修改时间、大小，以及常见文件（PDF、Word、Excel、PPT、文本等）的正文。新安装默认搜索全部本地磁盘，你排除的文件夹除外；只读 Windows 允许当前账户读取的内容。关闭「搜索全部磁盘」后只读你选择的位置。</li>
 <li>这些内容只保存在你电脑上的索引文件里（位置可以在「设置 → 索引」中查看和更改）。</li>
 <li>预览 Word / PowerPoint 时，如果你安装了 Microsoft Office，会由 Office 在本机生成预览页面，同样只在你的电脑上。</li>
 <li>「我的网页」：为了让你能搜到收藏过和看过的网页，PrismSpot 会读取本机 Edge、Chrome、Firefox 的收藏夹和历史记录（只读，不修改浏览器的文件），保存在你电脑上的一个资料库里，不上传。可以在「设置 → 联网搜索」里关闭。</li>
@@ -39,10 +39,10 @@ hr{border:none;border-top:1px solid var(--line);margin:40px 0}
 <h2>联网</h2>
 <p>PrismSpot 没有自己的服务器，不向我们发送任何内容。下面是软件会访问网络的全部情形：</p>
 <ul>
-<li><strong>全网搜索（搜索窗口的「全网」开关，默认打开，点一下即可关闭）</strong>：你输入的搜索词会发给提供结果的公开来源，例如 Google 新闻、维基百科、Hacker News、Stack Overflow、GitHub、arXiv、OpenAlex、Crossref、Openverse、Wikimedia Commons、必应视频、Dailymotion、PeerTube，以及没有设置 AI 时翻译所用的 MyMemory。请求里只有搜索词和软件名称，不带账号，也不带你浏览器里的 Cookie。每个来源都可以在「设置 → 联网搜索 → 搜索来源」里单独关闭。这些来源如何处理收到的请求，以它们各自的隐私政策为准。</li>
+<li><strong>全网搜索（搜索窗口的「全网」开关，默认关闭，点一下打开，再点一下关闭；1.0.54 及更早的版本默认打开）</strong>：你输入的搜索词会发给提供结果的公开来源，例如 Google 新闻、维基百科、Hacker News、Stack Overflow、GitHub、arXiv、OpenAlex、Crossref、Openverse、Wikimedia Commons、必应视频、Dailymotion、PeerTube，以及没有设置 AI 时翻译所用的 MyMemory。请求里只有搜索词和软件名称，不带账号，也不带你浏览器里的 Cookie。每个来源都可以在「设置 → 联网搜索 → 搜索来源」里单独关闭。这些来源如何处理收到的请求，以它们各自的隐私政策为准。</li>
 <li>选中一条网页结果时，软件会读取这个网页来显示摘要，并下载站点图标；关闭「全网」后不会读取。</li>
 <li>「在浏览器中搜索」会在你自己的浏览器里打开搜索引擎的页面，之后由浏览器和搜索引擎处理。</li>
-<li><strong>可信站点资讯库（默认打开，可在「设置 → 联网搜索」关闭）</strong>：软件在后台读取一批新闻网站公开的订阅源（RSS）和站点地图，把文章标题和摘要存在你的电脑上，供搜索时使用。这个过程不发送你的任何信息。</li>
+<li><strong>可信站点资讯库（新安装默认关闭，可在「设置 → 联网搜索」开关；1.0.54 及更早的版本默认打开）</strong>：软件在后台读取一批新闻网站公开的订阅源（RSS）和站点地图，把文章标题和摘要存在你的电脑上，供搜索时使用。这个过程不发送你的任何信息。</li>
 <li>「抓取收藏页正文」（默认关闭）：打开后，软件会访问你收藏的网页并把正文存在本机，方便搜索。</li>
 <li><strong>检查更新（默认每天一次，可在设置里关闭）</strong>：从 Microsoft Store 安装的版本通过 Microsoft Store 检查和安装更新。</li>
 <li>通过 Microsoft Store 查询和购买会员，由 Windows 和 Microsoft Store 完成，遵循 <a href="https://privacy.microsoft.com/">Microsoft 隐私声明</a>，我们看不到你的付款信息。</li>
@@ -75,10 +75,10 @@ hr{border:none;border-top:1px solid var(--line);margin:40px 0}
 <hr>
 
 <h1 style="font-size:20px">Privacy Policy (English)</h1>
-<p class="date">Updated 20 November 2026 (version 1.0.52 and later)</p>
+<p class="date">Updated 1 December 2026 (version 1.0.55 and later)</p>
 <p>PrismSpot runs on your PC. Your files and the index stay on your PC; we do not collect, upload or sell your files or personal data, there are no statistics or ads, and no account is needed. PrismSpot has no server of its own and sends nothing to us.</p>
-<p><strong>What it reads.</strong> To make files searchable, it reads file names, folders, sizes, dates and the text of supported documents in the locations you choose, and stores them in an index on your PC. For “My web pages” it reads the bookmarks and history of Edge, Chrome and Firefox on this PC (read only) into a library kept on your PC; you can turn this off in Settings.</p>
-<p><strong>When it uses the network.</strong> (1) Web search (the “Web” switch in the search window, on by default, one click turns it off): the words you type are sent to the public sources that provide results, such as Google News, Wikipedia, Hacker News, Stack Overflow, GitHub, arXiv, OpenAlex, Crossref, Openverse, Wikimedia Commons, Bing Videos, Dailymotion, PeerTube and MyMemory (translation). Requests carry the search words and the app’s name only, with no account and none of your browser’s cookies; each source can be switched off in Settings, and each handles requests under its own privacy policy. (2) Selecting a web result reads that page for its summary and downloads the site’s icon. (3) “Search in the browser” opens a search engine in your own browser. (4) The trusted-site news library (on by default, can be turned off) reads public RSS feeds and sitemaps of news sites in the background and keeps titles and summaries on your PC; nothing about you is sent. (5) “Fetch bookmarked pages” (off by default) visits the pages you bookmarked and keeps their text on your PC. (6) Checking for updates (once a day by default, can be turned off) and checking or buying a membership go through the Microsoft Store under the <a href="https://privacy.microsoft.com/">Microsoft Privacy Statement</a>; we never see your payment details.</p>
+<p><strong>What it reads.</strong> To make files searchable, it reads file names, folders, sizes, dates and the text of supported documents on this PC’s local drives (all of them by default for new installs, except the folders you exclude, and only what Windows lets your account read; with “Search all drives” off, only the locations you choose), and stores them in an index on your PC. For “My web pages” it reads the bookmarks and history of Edge, Chrome and Firefox on this PC (read only) into a library kept on your PC; you can turn this off in Settings.</p>
+<p><strong>When it uses the network.</strong> (1) Web search (the “Web” switch in the search window, off by default, one click turns it on or off; on by default in version 1.0.54 and earlier): the words you type are sent to the public sources that provide results, such as Google News, Wikipedia, Hacker News, Stack Overflow, GitHub, arXiv, OpenAlex, Crossref, Openverse, Wikimedia Commons, Bing Videos, Dailymotion, PeerTube and MyMemory (translation). Requests carry the search words and the app’s name only, with no account and none of your browser’s cookies; each source can be switched off in Settings, and each handles requests under its own privacy policy. (2) Selecting a web result reads that page for its summary and downloads the site’s icon. (3) “Search in the browser” opens a search engine in your own browser. (4) The trusted-site news library (off by default for new installs, on by default in version 1.0.54 and earlier; it can be turned on or off in Settings) reads public RSS feeds and sitemaps of news sites in the background and keeps titles and summaries on your PC; nothing about you is sent. (5) “Fetch bookmarked pages” (off by default) visits the pages you bookmarked and keeps their text on your PC. (6) Checking for updates (once a day by default, can be turned off) and checking or buying a membership go through the Microsoft Store under the <a href="https://privacy.microsoft.com/">Microsoft Privacy Statement</a>; we never see your payment details.</p>
 <p><strong>AI assistant</strong> (off by default; needs your own AI service key). When you ask a question, your question, the conversation, the passages of your documents found for the answer and the contents of “AI memory” are sent to the AI service you chose (for example DeepSeek) with your own key, and handled under that service’s privacy policy. Your key is stored on your PC. AI memory is kept on your PC only and can be viewed, deleted or turned off in Settings. A keyed search service you choose for the assistant (DeepSeek search, Bocha, Tavily) receives the search words.</p>
 <p><strong>AI access (MCP, a member feature).</strong> If you turn it on, the AI apps you configure can search and read your indexed files; what they do with that content is governed by their own privacy policies, and you can turn it off at any time.</p>
 <p><strong>Deleting data.</strong> Deleting the index folder and the folders %AppData%\PrismSpot and %LocalAppData%\PrismSpot removes everything the app stored. Contact: <a href="https://github.com/snowylove666-tech/prismspot/issues">feedback</a>.</p>
